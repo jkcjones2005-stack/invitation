@@ -1,0 +1,59 @@
+:root{--bg:#fff0f6;--card:#fff;--accent:#d6336c;--text:#333}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,sans-serif}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#fff9fb, #fff0f6);color:var(--text)}
+.card{max-width:420px;margin:6vh auto;padding:28px 26px;border-radius:16px;background:linear-gradient(180deg,#fff6fb,#ffeef6);box-shadow:0 10px 30px rgba(214,51,108,0.12);text-align:center;position:relative;border:1px solid rgba(214,51,108,0.06)}
+h1{color:var(--accent);margin:0 0 16px}
+label{display:block;margin-bottom:8px;font-weight:600}
+input{width:100%;padding:10px 12px;margin-bottom:12px;border:1px solid #e8d6de;border-radius:8px;font-size:16px}
+button{background:var(--accent);color:#fff;border:none;padding:10px 16px;border-radius:8px;font-size:16px;cursor:pointer}
+button:active{transform:translateY(1px)}
+.hidden{display:none}
+#message{margin-top:16px;font-size:18px;font-weight:700;color:var(--accent)}
+
+.photo{width:180px;height:180px;border-radius:12px;margin:0 auto 14px;object-fit:cover;display:block}
+.thanks-photo{width:220px;height:220px;border-radius:16px;box-shadow:0 8px 24px rgba(214,51,108,0.16)}
+.message{font-size:20px;font-weight:800;color:var(--accent);margin-top:6px}
+.submessage{font-size:20px;color:var(--accent);font-weight:700;margin-top:8px}
+.caption{font-size:15px;color:#b33a5a;margin-top:10px}
+
+.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+/* Back link on thank-you page */
+.back-link{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700}
+.back-link:active{transform:translateY(1px)}
+button.back-link{border:none;cursor:pointer}
+
+/* Card-only view: hide controls and expand card for export/print */
+.card-only .controls{display:none !important}
+.card-only .card{max-width:760px;margin:4vh auto;padding:40px;border-radius:18px}
+
+/* Marriage certificate card */
+.certificate-card{background:linear-gradient(135deg,#ffe4f0,#ffb6d9) !important;border:3px solid var(--accent);max-width:700px}
+.certificate-card h1{font-size:32px;margin-bottom:24px;text-transform:uppercase;letter-spacing:2px}
+.cert-body{padding:28px 0;border-top:2px solid var(--accent);border-bottom:2px solid var(--accent);margin:16px 0}
+.cert-text{font-size:18px;color:var(--accent);font-weight:700;margin:12px 0;letter-spacing:1px}
+.names{font-size:26px;color:var(--accent);font-weight:800;margin:20px 0;text-transform:uppercase}
+.names .partner{color:#d6336c;font-style:italic}
+.names .partner-name{color:#ff6b8a;font-style:italic}
+.cert-date{font-size:18px;color:#b33a5a;font-weight:700;margin:12px 0;letter-spacing:0.5px}
+
+/* decorative heart on card */
+.card::after{content:'❤';position:absolute;right:18px;top:12px;font-size:36px;color:rgba(214,51,108,0.08);transform:rotate(-12deg)}
+
+/* NO vanish animation */
+.no.vanished{opacity:0;transform:scale(0.6) translateY(-6px);pointer-events:none}
+
+/* responses table */
+.responses-table{width:100%;border-collapse:collapse;margin-top:8px}
+.responses-table th,.responses-table td{padding:8px 10px;border-bottom:1px solid rgba(0,0,0,0.06);text-align:left}
+.responses-table thead th{background:linear-gradient(90deg,#fff0f6,#fff9fb);color:var(--accent);font-weight:700}
+.responses-table tr:nth-child(even){background:rgba(214,51,108,0.03)}
+.actions{display:flex;gap:10px;justify-content:center;margin-top:14px}
+.actions .yes{background:var(--accent)}
+.actions .no{background:#ff7fb0}
+.actions button{padding:10px 20px;border-radius:8px;border:none;color:#fff;font-weight:700}
+
+/* Toggle direction for NO button by reversing the actions container */
+.actions.reversed{flex-direction:row-reverse}
+.actions button{transition:transform 180ms ease, box-shadow 180ms ease}
+.actions button:hover{transform:translateY(-3px)}
+.no{box-shadow:0 6px 18px rgba(255,127,176,0.18)}

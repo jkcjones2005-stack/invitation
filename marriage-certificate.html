@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Marriage Certificate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card certificate-card">
+    <h1>Marriage certificate</h1>
+
+    <div class="cert-body">
+      <p class="cert-text">THIS IS TO CLARIFY THAT</p>
+      
+      <p class="names"><span class="partner">Kevin</span> &amp; <span id="partnerName" class="partner-name">[Name]</span></p>
+      <p class="cert-text">Were wed on</p>
+      <p class="cert-date">Day of February 14, 2026</p>
+    </div>
+
+    <div style="margin-top:18px">
+      <a href="thanks.html" class="back-link">Back</a>
+      <a href="index.html" class="back-link" style="margin-left:8px">Home</a>
+    </div>
+  </main>
+
+  <script>
+    (function(){
+      var name = sessionStorage.getItem('valentineName') || '';
+      var el = document.getElementById('partnerName');
+      if(el) el.textContent = name || 'Your Name';
+    })();
+  </script>
+</body>
+</html>
